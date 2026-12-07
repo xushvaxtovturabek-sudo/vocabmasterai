@@ -1,0 +1,25 @@
+# VocabMaster AI (@vocabmasterai_bot)
+
+> VocabMaster AI — Telegramdagi bepul sun'iy intellektli til o'rganish boti. 20 ta tilda so'zlarni yodlash, talaffuzni mashq qilish, AI bilan mashq va suhbat, savol-javob hamda avtomatik testlar. Bot 24/7 ishlaydi.
+
+Telegram havolasi: https://t.me/vocabmasterai_bot
+Bot username: @vocabmasterai_bot
+Narxi: bepul
+Muallif: To'rabek Xushvaxtov (https://t.me/xushvakhtov_t)
+
+## Imkoniyatlar
+- 20 ta tilda so'zlarni yodlash va lug'at
+- Talaffuzni mashq qilish
+- AI bilan mashq va suhbat
+- So'z uchun misol gaplar va izoh
+- AI bilan savol-javob
+- Avtomatik test yaratish: /aitest buyrug'i
+- Turli AI xarakterlari (qattiq ustoz, motivator va boshqalar)
+
+## Qanday boshlanadi
+1. https://t.me/vocabmasterai_bot ni oching
+2. Start (/start) tugmasini bosing
+3. Tilni va bo'limni tanlang yoki savol yozing
+
+## Kimlar uchun
+Chet tillarini o'rganmoqchi bo'lgan va so'z yodlash, talaffuz hamda AI bilan mashq qilishni xohlagan o'quvchilar uchun.
